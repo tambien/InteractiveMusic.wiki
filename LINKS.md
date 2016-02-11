@@ -1,4 +1,6 @@
-## Web
+## Web Interactives
+
+[Piano Phase - Alex Chen (music by Steve Reich)](http://www.pianophase.com/)
 
 [Superlooper - universlabs](http://superlooper.universlabs.co.uk/)
 
@@ -31,6 +33,10 @@
 [Sampulator - stevespaced](http://sampulator.com/)
 
 ## Apps / Games
+
+[Bloom - Brian Eno & Peter Chilvers](https://www.youtube.com/watch?v=2tZ7eWqHsdg)
+
+[Music Mouse - Laura Spiegel](https://www.youtube.com/watch?v=D-mmEvGOopk)
 
 [Polyfauna - Radiohead](http://www.radiohead.com/deadairspace/140211/PolyFauna)
 
@@ -97,3 +103,11 @@
 [Addy Osmandi - Javascript design Pattern](http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
 
 [Gesture recognition using Doppler shifts - Daniel Rapp](http://danielrapp.github.io/doppler/)
+
+[Overt and Hidden Processes in 20th Century Music](http://vbn.aau.dk/files/43050326/Processes.EC.pdf)
+
+[Introduction to Computer Music: Digital Audio](http://www.indiana.edu/~emusic/etext/digital_audio/chapter5_digital.shtml)
+
+[Intro to Synthesis](http://beausievers.com/synth/synthbasics/)
+
+[Javascript: The Good Parts - Crockford, Chapters 2-4](http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742/ref=sr_1_1?s=books&ie=UTF8&qid=1417638918&sr=1-1&keywords=javascript+the+good+parts)
