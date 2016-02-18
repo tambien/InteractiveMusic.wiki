@@ -2,7 +2,7 @@
 
 Name. Link. Give a one sentence description of your piece. 
 
-Doo Yon Kim(Don). [BLOG](https://doohickyy.wordpress.com/category/spring-2016/interactive-music/)
+Doo Yon Kim(Don). [BLOG](https://doohickyy.wordpress.com/2016/02/17/interactive-music-week3/)
 Description: sadness music <-> canvas interactivity
 
 
