@@ -3,7 +3,7 @@
 Name. Link. Give a one sentence description of your piece. 
 
 Doo Yon Kim(Don). [BLOG](https://doohickyy.wordpress.com/category/spring-2016/interactive-music/)
-Description: sadness music <-> canvas
+Description: sadness music <-> canvas interactity
 
 
 Jonathan Gallagher, repo here: [IM_HW](https://github.com/GallagherJ/IM_HW) Week 3: XY Pad for moving between dimensions. needs to be run of localhost with SimpleHTTPServer or similar.
