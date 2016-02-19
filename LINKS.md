@@ -32,6 +32,8 @@
 
 [Sampulator - stevespaced](http://sampulator.com/)
 
+[See Hear Party] (http://www.seehearparty.com/)
+
 ## Apps / Games
 
 [Bloom - Brian Eno & Peter Chilvers](https://www.youtube.com/watch?v=2tZ7eWqHsdg)
