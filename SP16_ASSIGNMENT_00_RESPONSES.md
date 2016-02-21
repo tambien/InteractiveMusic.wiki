@@ -11,3 +11,5 @@ Jonathan Gallagher, repo here: [IM_HW](https://github.com/GallagherJ/IM_HW) Week
 Jared Friedman - http://gemuse.org/SoundMemoryGame2 - memory game for sound intervals
 
 Eve Weinberg - expressing Open vs Closed (http://itpblog.evejweinberg.com/Homework/Open/)
+
+Chino - (https://jsfiddle.net/chjno/2f11cfdj/22/)
