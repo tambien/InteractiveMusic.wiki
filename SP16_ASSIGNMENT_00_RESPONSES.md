@@ -12,4 +12,4 @@ Jared Friedman - http://gemuse.org/SoundMemoryGame2 - memory game for sound inte
 
 Eve Weinberg - expressing Open vs Closed (http://itpblog.evejweinberg.com/Homework/Open/)
 
-Chino - (https://jsfiddle.net/chjno/2f11cfdj/22/)
+Chino - (https://jsfiddle.net/chjno/2f11cfdj/24/)
