@@ -5,7 +5,7 @@ Name. Link. Give a one sentence description of your piece.
 Doo Yon Kim(Don). [BLOG](https://doohickyy.wordpress.com/2016/02/17/interactive-music-week3/)
 Description: sadness music <-> canvas interactivity
 
-
+Daniel Silber-Baker - [Link to project](http://www.danielsilber-baker.com/IM_class/NebulousWebSound/). A 3 track conversation between, Nina Simone - The Clips - Voicemails of mine from: My friend Chris Hollis who is calling from and in prison, his mom, a friend of mine giving love and support on the anniversary of the event that lead to Hollis being in prison,
 Jonathan Gallagher, repo here: [IM_HW](https://github.com/GallagherJ/IM_HW) Week 3: XY Pad for moving between dimensions. needs to be run of localhost with SimpleHTTPServer or similar.
 
 Jared Friedman - http://gemuse.org/SoundMemoryGame2 - memory game for sound intervals
