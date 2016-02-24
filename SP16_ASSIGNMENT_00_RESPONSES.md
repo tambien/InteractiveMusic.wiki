@@ -5,7 +5,7 @@ Name. Link. Give a one sentence description of your piece.
 Doo Yon Kim(Don). [BLOG](https://doohickyy.wordpress.com/2016/02/17/interactive-music-week3/)
 Description: sadness music <-> canvas interactivity
 
-Daniel Silber-Baker - [Link to project](http://www.danielsilber-baker.com/IM_class/NebulousWebSound/). A 3 track conversation between, Nina Simone - The Clips - Voicemails of mine from: My friend Chris Hollis who is calling from and in prison, his mom, a friend of mine giving love and support on the anniversary of the event that lead to Hollis being in prison.
+Daniel Silber-Baker - [Link to project](http://www.danielsilber-baker.com/NebulousWebSound/). A 3 track conversation between, Nina Simone - The Clips - Voicemails of mine from: My friend Chris Hollis who is calling from and in prison, his mom, a friend of mine giving love and support on the anniversary of the event that lead to Hollis being in prison.
 
 
 
