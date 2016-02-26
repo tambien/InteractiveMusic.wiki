@@ -18,3 +18,5 @@ Eve Weinberg - expressing Open vs Closed (http://itpblog.evejweinberg.com/Homewo
 Chino - (https://jsfiddle.net/chjno/2f11cfdj/24/)
 
 KC- Random (http://codepen.io/karathrop/pen/yedzmq)
+
+Eve - Markov Chain (http://itpblog.evejweinberg.com/Homework/HF/)
