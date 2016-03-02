@@ -22,3 +22,5 @@ KC- Random (http://codepen.io/karathrop/pen/yedzmq)
 Eve - Markov Chain (http://itpblog.evejweinberg.com/Homework/HF/)
 
 Aaron - 16 step sequencer (http://aaronmontoyamoraga.com/02_fall_2016/sequencer/)
+
+Eve - Plant Jam...a bit buggy. (http://itpblog.evejweinberg.com/Homework/PlantJam/)
