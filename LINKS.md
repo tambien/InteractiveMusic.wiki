@@ -92,6 +92,8 @@
 
 [::vtol:: oil](https://vimeo.com/117032507)
 
+[Vi Hart - What is up with Noises?](https://www.youtube.com/watch?v=i_0DXxNeaQ0)
+
 ## Text
 
 [Problems and Prospects for Intimate Musical Control of Computers - David Wessel, Matt Wright](http://xenia.media.mit.edu/~mbb/bid_www_class/readings/wessel.pdf)
