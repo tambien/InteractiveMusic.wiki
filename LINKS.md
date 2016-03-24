@@ -74,6 +74,8 @@
 
 ## Video
 
+[Imogen Heap and MIT Media Lab] (https://www.youtube.com/watch?v=7oeEQhOmGpg)
+
 [Wikidrummer](https://www.youtube.com/watch?v=mY-f68J5PPo)
 
 [Synchromy - Norm McLaren](https://www.youtube.com/watch?v=UmSzc8mBJCM)
