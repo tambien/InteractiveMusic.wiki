@@ -118,6 +118,8 @@
 
 [Javascript: The Good Parts - Crockford, Chapters 2-4](http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742/ref=sr_1_1?s=books&ie=UTF8&qid=1417638918&sr=1-1&keywords=javascript+the+good+parts)
 
+[Seeing Sound: New Music Visualization (sound analysis and visualization) - Kadenze blog](https://blog.kadenze.com/2016/04/11/seeing-sound-music-visualization-tools/)
+
 ## Podcasts
 
 [Tuner](http://www.tuner.show/)
